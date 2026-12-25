@@ -76,7 +76,7 @@ resolve_fullname(Map, Ns) ->
 get_items_type(#avro_map_type{ type = SubType }) ->
   SubType.
 
-%% @doc Evaluate callback to update itmes type.
+%% @doc Evaluate callback to update items type.
 -spec update_items_type(map_type(), fun((type_or_name()) -> type_or_name())) ->
         map_type().
 update_items_type(#avro_map_type{type = IT} = T, F) ->

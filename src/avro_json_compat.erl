@@ -16,7 +16,7 @@
 %%% under the License.
 %%%
 %%% @doc Compatibility layer for JSON encoding/decoding.
-%%% Uses Erlang's native json module on OTP 27+
+%%% Uses Erlang's native json module on OTP 27+,
 %%% falls back to jsone on older versions.
 %%% @end
 %%%-----------------------------------------------------------------------------
@@ -39,7 +39,7 @@
                     {[{binary(), json_value()}]}.
 
 %% NB: atom() only for encoder inputs.
-%% No atom created when decode.
+%% No atom created when decoding.
 -type string_value() :: atom() | binary().
 
 -type json_value() :: null
