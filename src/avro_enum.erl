@@ -50,12 +50,12 @@
 %%% API
 %%%=============================================================================
 
-%% @doc Declare a enum type with default properties.
+%% @doc Declare an enum type with default properties.
 -spec type(name_raw(), [symbol_raw()]) -> enum_type() | no_return().
 type(Name, Symbols) ->
   type(Name, Symbols, []).
 
-%% @doc Declare a enum type.
+%% @doc Declare an enum type.
 -spec type(name_raw(), [symbol_raw()], avro:type_props()) ->
         enum_type() | no_return().
 type(Name0, Symbols0, Opts) ->
@@ -90,7 +90,7 @@ resolve_fullname(#avro_enum_type{ fullname = Fullname
                   , aliases  = NewAliases
                   }.
 
-%% @doc Create a enum wrapped (boxed) value.
+%% @doc Create an enum wrapped (boxed) value.
 -spec new(enum_type(), avro_value() | symbol_raw()) ->
         avro_value() | no_return().
 new(Type, Value) when ?IS_ENUM_TYPE(Type) ->
